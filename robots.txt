@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trnzsqp.cn/sitemap.xml

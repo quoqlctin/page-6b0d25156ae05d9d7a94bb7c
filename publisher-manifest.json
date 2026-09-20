@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fa359df22e11526515fdb271",
+  "owner": "quoqlctin",
+  "repo": "page-6b0d25156ae05d9d7a94bb7c",
+  "title": "白月光",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6b0d25156ae05d9d7a94bb7c",
+      "a": "白月光",
+      "b": "机场官网线路发布页",
+      "entity": "白月光",
+      "brand": "白月光",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ab3516e44347a09452503fb9f1e7408d0cec83df53eaa7fb36534e3a88e875b4",
+      "content": {
+        "primary_entity": "白月光",
+        "keyword1": "白月光",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端：手机、电脑、路由器分别对应不同软件。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备和流量需求挑选套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松连接",
+          "AI_DESCRIPTION": "，提供多档流量套餐与客户端配置指引，覆盖手机、电脑和路由器等设备，方便按需选用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。可按日常用量和设备数挑选。",
+          "AI_FAQ_ANSWER_2": "短时间少量设备用基础版月付即可；长期多设备建议旗舰版或团队版年付，年付价格为 ¥150、¥350 或 ¥850，比月付更划算。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中导入订阅链接即可，Clash、Shadowrocket、v2rayN 等客户端都支持订阅导入方式，具体步骤可参照客户端自身文档。",
+          "AI_FAQ_ANSWER_4": "基础版 3 台、旗舰版 5 台、团队版 20 台。如果同时在线设备较多，选择旗舰版或团队版更合适。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化和 7x24 优先工单支持，团队版有 VIP 专属高带宽节点和专属客户经理，适合对线路质量要求较高的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "白月光套餐分别提供多少流量和设备数量？",
+          "AI_FAQ_QUESTION_2": "月付和年付哪个更合适？",
+          "AI_FAQ_QUESTION_3": "订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_4": "同时在线设备数量如何限制？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版在加速方面有什么不同？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量到线路质量，按实际需求挑选套餐。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15 含 100GB 流量，适合日常浏览和轻度视频。",
+          "AI_FEATURE_TEXT_2": "旗舰版月付 ¥35 含 300GB 流量，支持 5 台设备，IPLC 专线优化游戏加速。",
+          "AI_FEATURE_TEXT_3": "团队版月付 ¥85 含 1000GB 流量，支持 20 台设备，配有 VIP 高带宽节点。",
+          "AI_FEATURE_TITLE_1": "入门轻量",
+          "AI_FEATURE_TITLE_2": "进阶加速",
+          "AI_FEATURE_TITLE_3": "多人共享",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到开始使用的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "白月光提供多档流量套餐，覆盖基础版、旗舰版和团队版，支持多种客户端订阅导入，适合手机、电脑及路由器等设备使用。",
+          "AI_HERO_SUBTITLE": "多档套餐按需选",
+          "AI_HIGHLIGHT_1": "多档套餐灵活选",
+          "AI_HIGHLIGHT_2": "多设备订阅支持",
+          "AI_HIGHLIGHT_3": "IPLC 专线加速",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与设备，团队版面向多人高带宽场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量需求，从基础版、旗舰版、团队版中挑选合适的一档。",
+          "AI_STEP_TEXT_2": "确认常用设备的系统类型，查看对应客户端是否支持当前使用环境。",
+          "AI_STEP_TEXT_3": "获取订阅链接后，参照所用客户端的文档完成导入和连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "白月光加速器套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "trnzsqp.cn",
+    "host": "trnzsqp.cn"
+  },
+  "file_hashes": {
+    "index.html": "0794446e1309989db877075d0da92b3d6f32b775b42a9bc9858d1f05fb14f737",
+    "sitemap.xml": "0bda9cab492085edf212c27c6019ab93852f42e5c5c5ec74508737fc3b7164b5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "645bbdc43329431df17568d8fc2f11acd850f581b4ee67d09c942ce407be08e3",
+    "robots.txt": "bf46394bb85eacfa2cb7f65d454b7b1808f792bf0cd1e58abe1045c0b384498c",
+    "9522f97c4b586c9cbe0119b7fd3c551a.txt": "1c9e6ea21349a375393b027f9d8f6bb4c07fcb9c947525e328d018fff39512f5"
+  },
+  "revision": "bee1c2e37e4fc3ea2af7958eca44346eef6983c57941c135b5c37dbba7cdfcf2"
+}
